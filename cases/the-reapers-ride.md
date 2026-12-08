@@ -1,6 +1,6 @@
 # The Reaper's Ride — Grim Reaper Voxel Diorama
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/the-reapers-ride
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/the-reapers-ride
 
 A procedural Three.js voxel diorama of the Grim Reaper riding a jack-o-lantern beast through a moonlit graveyard, with a soundtrack the model synthesized itself via Web Audio on follow-up.
 
@@ -22,13 +22,13 @@ Follow-up: "Are you able to add some cool audio background and effects?"
 
 ## Output
 
-[![The Reaper's Ride — Grim Reaper Voxel Diorama — watch on EvalCases](https://files.evalcases.com/cases/the-reapers-ride/video-1-poster-daaf95a8aeba.jpg)](https://www.evalcases.com/cases/the-reapers-ride)
+[![The Reaper's Ride — Grim Reaper Voxel Diorama — watch on VibeBench](https://files.evalcases.com/cases/the-reapers-ride/video-1-poster-daaf95a8aeba.jpg)](https://www.evalcases.com/cases/the-reapers-ride)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/the-reapers-ride)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/the-reapers-ride)
 
 **Note:** Via @ivanfioravanti on X. Model self-reviewed with headless-Chrome screenshots and fixed its own bugs unprompted. Audio was a follow-up — it synthesized the whole soundtrack with Web Audio: wind, D-minor drone, crickets, owl, raven, church bell, music-box motif, generated reverb, footsteps panned to the beast's position.
 
 ---
-[Original post](https://x.com/ivanfioravanti/status/2124793951546691814) by @ivanfioravanti · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/the-reapers-ride)
+[Original post](https://x.com/ivanfioravanti/status/2124793951546691814) by @ivanfioravanti · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/the-reapers-ride)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-glm-5-4-cases/issues/new)._

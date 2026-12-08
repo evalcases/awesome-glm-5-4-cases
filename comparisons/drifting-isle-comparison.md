@@ -1,6 +1,6 @@
 # Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/drifting-isle-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/drifting-isle-comparison
 
 A one-shot procedural floating-island meadow scene with dense grass, waterfalls, and a day/night cycle; GLM-5.4 produced denser grass and better water than DeepSeek V4.1 Flash in a side-by-side comparison.
 
@@ -14,9 +14,9 @@ A one-shot procedural floating-island meadow scene with dense grass, waterfalls,
 
 ## Side-by-side output
 
-[![Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash — watch on EvalCases](https://files.evalcases.com/cases/drifting-isle-comparison/video-1-poster-e63f1a6167fc.jpg)](https://www.evalcases.com/cases/drifting-isle-comparison)
+[![Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash — watch on VibeBench](https://files.evalcases.com/cases/drifting-isle-comparison/video-1-poster-e63f1a6167fc.jpg)](https://www.evalcases.com/cases/drifting-isle-comparison)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/drifting-isle-comparison)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/drifting-isle-comparison)
 
 ## What the author said
 
@@ -35,6 +35,6 @@ A one-shot procedural floating-island meadow scene with dense grass, waterfalls,
 > Overall GLM-5.4 did it better, it also needed less tokens compared to Deepseek flash.
 
 ---
-[Original post](https://x.com/ItsmeAjayKV/status/2124801100918448547) by @ItsmeAjayKV · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/drifting-isle-comparison)
+[Original post](https://x.com/ItsmeAjayKV/status/2124801100918448547) by @ItsmeAjayKV · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/drifting-isle-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-glm-5-4-cases/issues/new)._

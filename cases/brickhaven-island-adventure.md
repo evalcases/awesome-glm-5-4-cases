@@ -1,6 +1,6 @@
 # Brickhaven — Toy-Brick Island Adventure
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/brickhaven-island-adventure
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/brickhaven-island-adventure
 
 A LEGO-style toy-brick island adventure game with a mission picker: Sky Airship, Lighthouse Rescue, Rainbow Bridge and Island Music Fest.
 
@@ -13,13 +13,13 @@ A LEGO-style toy-brick island adventure game with a mission picker: Sky Airship,
 
 ## Output
 
-[![Brickhaven — Toy-Brick Island Adventure — watch on EvalCases](https://files.evalcases.com/cases/brickhaven-island-adventure/video-1-poster-3a4e947126d9.jpg)](https://www.evalcases.com/cases/brickhaven-island-adventure)
+[![Brickhaven — Toy-Brick Island Adventure — watch on VibeBench](https://files.evalcases.com/cases/brickhaven-island-adventure/video-1-poster-3a4e947126d9.jpg)](https://www.evalcases.com/cases/brickhaven-island-adventure)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/brickhaven-island-adventure)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/brickhaven-island-adventure)
 
 **Note:** Via @RealFedeURU on X, captioned “Build by GLM-5.4”.
 
 ---
-[Original post](https://x.com/RealFedeURU/status/2125186437729677597) by @RealFedeURU · added to EvalCases on 2026-11-24 · [View on evalcases.com](https://www.evalcases.com/cases/brickhaven-island-adventure)
+[Original post](https://x.com/RealFedeURU/status/2125186437729677597) by @RealFedeURU · added to VibeBench on 2026-11-24 · [View on evalcases.com](https://www.evalcases.com/cases/brickhaven-island-adventure)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-glm-5-4-cases/issues/new)._
