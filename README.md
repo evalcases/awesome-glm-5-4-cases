@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/glm-5-4"><img src="assets/banner.png" width="100%" alt="GLM-5.4 examples &amp; prompts on VibeBench"></a>
+
 # Awesome GLM-5.4 cases: examples & prompts
 
 > “Generalized Coding with Our First Loop Transformer” — [Z.ai](https://x.com/Zai_org/status/2124811995912286352)
