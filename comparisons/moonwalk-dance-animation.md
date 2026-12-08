@@ -13,9 +13,9 @@ An animated dancer moonwalking under a spotlight — GLM-5.4's gold-and-navy sui
 
 ## Side-by-side output
 
-[![Moonwalk Dance Animation — play on EvalCases](https://files.evalcases.com/cases/moonwalk-dance-animation/video-1-poster-41a67a70c18c.jpg)](https://www.evalcases.com/cases/moonwalk-dance-animation)
+[![Moonwalk Dance Animation — watch on EvalCases](https://files.evalcases.com/cases/moonwalk-dance-animation/video-1-poster-41a67a70c18c.jpg)](https://www.evalcases.com/cases/moonwalk-dance-animation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/moonwalk-dance-animation) · [Video file](https://files.evalcases.com/cases/moonwalk-dance-animation/video-1-3561c0c6edaa.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/moonwalk-dance-animation)
 
 ## What the author said
 

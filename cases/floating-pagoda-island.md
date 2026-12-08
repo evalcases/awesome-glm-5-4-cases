@@ -14,9 +14,9 @@ A voxel floating island with a five-story pagoda, torii gate, koi pond and bloom
 
 ## Output
 
-[![Floating Pagoda Island (One-Shot) — play on EvalCases](https://files.evalcases.com/cases/floating-pagoda-island/video-1-poster-bb9ae82ba8bf.jpg)](https://www.evalcases.com/cases/floating-pagoda-island)
+[![Floating Pagoda Island (One-Shot) — watch on EvalCases](https://files.evalcases.com/cases/floating-pagoda-island/video-1-poster-bb9ae82ba8bf.jpg)](https://www.evalcases.com/cases/floating-pagoda-island)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/floating-pagoda-island) · [Video file](https://files.evalcases.com/cases/floating-pagoda-island/video-1-28e5e0f73afb.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/floating-pagoda-island)
 
 **Note:** Via @EamonMcKiernan5 on X. One-shot result using GLM-5.4 in DeepSeek Harness with a /goal prompt, no follow-ups. Author notes it blew through two 5-hour lite-plan limits.
 

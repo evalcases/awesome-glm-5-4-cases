@@ -13,9 +13,9 @@ A LEGO-style toy-brick island adventure game with a mission picker: Sky Airship,
 
 ## Output
 
-[![Brickhaven — Toy-Brick Island Adventure — play on EvalCases](https://files.evalcases.com/cases/brickhaven-island-adventure/video-1-poster-3a4e947126d9.jpg)](https://www.evalcases.com/cases/brickhaven-island-adventure)
+[![Brickhaven — Toy-Brick Island Adventure — watch on EvalCases](https://files.evalcases.com/cases/brickhaven-island-adventure/video-1-poster-3a4e947126d9.jpg)](https://www.evalcases.com/cases/brickhaven-island-adventure)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/brickhaven-island-adventure) · [Video file](https://files.evalcases.com/cases/brickhaven-island-adventure/video-1-ee792c3bba3e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/brickhaven-island-adventure)
 
 **Note:** Via @RealFedeURU on X, captioned “Build by GLM-5.4”.
 

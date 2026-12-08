@@ -14,9 +14,9 @@ An interactive 3D macro-birdwatching scene — a fluffy long-tailed tit rendered
 
 ## Output
 
-[![Macro Birdwatching — GLSL Long-Tailed Tit — play on EvalCases](https://files.evalcases.com/cases/long-tailed-tit-birdwatching/video-1-poster-8ccf51f20559.jpg)](https://www.evalcases.com/cases/long-tailed-tit-birdwatching)
+[![Macro Birdwatching — GLSL Long-Tailed Tit — watch on EvalCases](https://files.evalcases.com/cases/long-tailed-tit-birdwatching/video-1-poster-8ccf51f20559.jpg)](https://www.evalcases.com/cases/long-tailed-tit-birdwatching)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/long-tailed-tit-birdwatching) · [Video file](https://files.evalcases.com/cases/long-tailed-tit-birdwatching/video-1-7439ea8f1c50.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/long-tailed-tit-birdwatching)
 
 **Note:** Via @chetaslua on X. Pure mathematical geometry + custom GLSL (108 shader programs, shell-textured fur). Bird is flyable around a snowy courtyard and spring greenhouse; includes a full pose / feather / animation debug panel.
 

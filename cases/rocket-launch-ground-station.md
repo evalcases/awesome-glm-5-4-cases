@@ -20,9 +20,9 @@ A Three.js ground-station rocket launch with telemetry HUD and countdown — ~3h
 
 ## Output
 
-[![Rocket Launch Ground Station — play on EvalCases](https://files.evalcases.com/cases/rocket-launch-ground-station/video-1-poster-7c8e70e0596d.jpg)](https://www.evalcases.com/cases/rocket-launch-ground-station)
+[![Rocket Launch Ground Station — watch on EvalCases](https://files.evalcases.com/cases/rocket-launch-ground-station/video-1-poster-7c8e70e0596d.jpg)](https://www.evalcases.com/cases/rocket-launch-ground-station)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/rocket-launch-ground-station) · [Video file](https://files.evalcases.com/cases/rocket-launch-ground-station/video-1-ccc5006d9e56.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rocket-launch-ground-station)
 
 [![Rocket Launch Ground Station](https://files.evalcases.com/cases/rocket-launch-ground-station/photo-1-c4d63c6e4268.jpg)](https://www.evalcases.com/cases/rocket-launch-ground-station)
 

@@ -14,9 +14,9 @@ A 95-second hand-drawn-style animated lyric video for the song "Hello! Hello!" �
 
 ## Output
 
-[![Hello! Hello! — Animated Canvas Music Video — play on EvalCases](https://files.evalcases.com/cases/hello-hello-music-video/video-1-poster-0bf2d6ffce63.jpg)](https://www.evalcases.com/cases/hello-hello-music-video)
+[![Hello! Hello! — Animated Canvas Music Video — watch on EvalCases](https://files.evalcases.com/cases/hello-hello-music-video/video-1-poster-0bf2d6ffce63.jpg)](https://www.evalcases.com/cases/hello-hello-music-video)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/hello-hello-music-video) · [Video file](https://files.evalcases.com/cases/hello-hello-music-video/video-1-580151928edd.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hello-hello-music-video)
 
 **Note:** Via @mikeluan123 on X (reposted by @Sin_Yiyao). Animation code, creative direction, and lyrics conceived by GLM-5.4 in HTML + Canvas; the song was ideated by the model and generated with a music-gen model.
 

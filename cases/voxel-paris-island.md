@@ -14,9 +14,9 @@ A voxel diorama of Paris as a floating island — Eiffel Tower, Haussmann blocks
 
 ## Output
 
-[![Voxel Paris Floating Island — play on EvalCases](https://files.evalcases.com/cases/voxel-paris-island/video-1-poster-621173c75086.jpg)](https://www.evalcases.com/cases/voxel-paris-island)
+[![Voxel Paris Floating Island — watch on EvalCases](https://files.evalcases.com/cases/voxel-paris-island/video-1-poster-621173c75086.jpg)](https://www.evalcases.com/cases/voxel-paris-island)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/voxel-paris-island) · [Video file](https://files.evalcases.com/cases/voxel-paris-island/video-1-281ca3bbf900.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/voxel-paris-island)
 
 **Note:** Via @RezAIT00 on X.
 

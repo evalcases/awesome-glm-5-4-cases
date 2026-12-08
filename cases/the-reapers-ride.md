@@ -22,9 +22,9 @@ Follow-up: "Are you able to add some cool audio background and effects?"
 
 ## Output
 
-[![The Reaper's Ride — Grim Reaper Voxel Diorama — play on EvalCases](https://files.evalcases.com/cases/the-reapers-ride/video-1-poster-daaf95a8aeba.jpg)](https://www.evalcases.com/cases/the-reapers-ride)
+[![The Reaper's Ride — Grim Reaper Voxel Diorama — watch on EvalCases](https://files.evalcases.com/cases/the-reapers-ride/video-1-poster-daaf95a8aeba.jpg)](https://www.evalcases.com/cases/the-reapers-ride)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/the-reapers-ride) · [Video file](https://files.evalcases.com/cases/the-reapers-ride/video-1-ce13c9779eb0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/the-reapers-ride)
 
 **Note:** Via @ivanfioravanti on X. Model self-reviewed with headless-Chrome screenshots and fixed its own bugs unprompted. Audio was a follow-up — it synthesized the whole soundtrack with Web Audio: wind, D-minor drone, crickets, owl, raven, church bell, music-box motif, generated reverb, footsteps panned to the beast's position.
 

@@ -14,9 +14,9 @@ A one-shot procedural floating-island meadow scene with dense grass, waterfalls,
 
 ## Side-by-side output
 
-[![Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash — play on EvalCases](https://files.evalcases.com/cases/drifting-isle-comparison/video-1-poster-e63f1a6167fc.jpg)](https://www.evalcases.com/cases/drifting-isle-comparison)
+[![Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash — watch on EvalCases](https://files.evalcases.com/cases/drifting-isle-comparison/video-1-poster-e63f1a6167fc.jpg)](https://www.evalcases.com/cases/drifting-isle-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/drifting-isle-comparison) · [Video file](https://files.evalcases.com/cases/drifting-isle-comparison/video-1-d0b971f7e2ed.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/drifting-isle-comparison)
 
 ## What the author said
 

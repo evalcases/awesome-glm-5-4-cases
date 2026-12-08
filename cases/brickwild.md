@@ -13,9 +13,9 @@ A LEGO-style 3D island game where a minifigure explorer collects 12 golden brick
 
 ## Output
 
-[![Brickwild — Golden Brick Island Adventure — play on EvalCases](https://files.evalcases.com/cases/brickwild/video-1-poster-3cec2405c6f0.jpg)](https://www.evalcases.com/cases/brickwild)
+[![Brickwild — Golden Brick Island Adventure — watch on EvalCases](https://files.evalcases.com/cases/brickwild/video-1-poster-3cec2405c6f0.jpg)](https://www.evalcases.com/cases/brickwild)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/brickwild) · [Video file](https://files.evalcases.com/cases/brickwild/video-1-0eb4a41446c0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/brickwild)
 
 **Note:** Via @louszbd on X. Day-1 GLM-5.4 test, hosted via ZCode. Collect all 12 golden bricks and the rocket builds itself on the launchpad to end the game.
 
