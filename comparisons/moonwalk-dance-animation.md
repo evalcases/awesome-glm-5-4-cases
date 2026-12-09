@@ -1,6 +1,6 @@
 # Moonwalk Dance Animation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/moonwalk-dance-animation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/moonwalk-dance-animation
 
 An animated dancer moonwalking under a spotlight — GLM-5.4's gold-and-navy suited figure rendered against GLM-5.3 on the same prompt and settings.
 
@@ -13,9 +13,9 @@ An animated dancer moonwalking under a spotlight — GLM-5.4's gold-and-navy sui
 
 ## Side-by-side output
 
-[![Moonwalk Dance Animation — watch on VibeBench](https://files.evalcases.com/cases/moonwalk-dance-animation/video-1-poster-41a67a70c18c.jpg)](https://www.evalcases.com/cases/moonwalk-dance-animation)
+[![Moonwalk Dance Animation — watch on EvalCases](https://files.evalcases.com/cases/moonwalk-dance-animation/video-1-poster-41a67a70c18c.jpg)](https://www.evalcases.com/cases/moonwalk-dance-animation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/moonwalk-dance-animation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/moonwalk-dance-animation)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ An animated dancer moonwalking under a spotlight — GLM-5.4's gold-and-navy sui
 > More to come 🔃
 
 ---
-[Original post](https://x.com/LatentOperatorX/status/2124757545701269827) by @LatentOperatorX · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/moonwalk-dance-animation)
+[Original post](https://x.com/LatentOperatorX/status/2124757545701269827) by @LatentOperatorX · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/moonwalk-dance-animation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-glm-5-4-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Brickwild — Golden Brick Island Adventure
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/brickwild
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/brickwild
 
 A LEGO-style 3D island game where a minifigure explorer collects 12 golden bricks and studs across a brick-built island, then builds a rocket on the launchpad — with WASD movement, double-jump, island map, timer, and sound.
 
@@ -13,13 +13,13 @@ A LEGO-style 3D island game where a minifigure explorer collects 12 golden brick
 
 ## Output
 
-[![Brickwild — Golden Brick Island Adventure — watch on VibeBench](https://files.evalcases.com/cases/brickwild/video-1-poster-3cec2405c6f0.jpg)](https://www.evalcases.com/cases/brickwild)
+[![Brickwild — Golden Brick Island Adventure — watch on EvalCases](https://files.evalcases.com/cases/brickwild/video-1-poster-3cec2405c6f0.jpg)](https://www.evalcases.com/cases/brickwild)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/brickwild)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/brickwild)
 
 **Note:** Via @louszbd on X. Day-1 GLM-5.4 test, hosted via ZCode. Collect all 12 golden bricks and the rocket builds itself on the launchpad to end the game.
 
 ---
-[Original post](https://x.com/louszbd/status/2124763783805694457) by @louszbd · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/brickwild)
+[Original post](https://x.com/louszbd/status/2124763783805694457) by @louszbd · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/brickwild)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-glm-5-4-cases/issues/new)._
