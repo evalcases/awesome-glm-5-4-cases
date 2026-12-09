@@ -10,7 +10,7 @@ The best real-world GLM-5.4 outputs people posted, picked by [EvalCases](https:/
 **Released:** 2026-11-23  
 **On EvalCases:** https://www.evalcases.com/models/glm-5-4
 
-## Cases (8)
+## Cases (12)
 
 <table>
 <tr>
@@ -22,12 +22,18 @@ The best real-world GLM-5.4 outputs people posted, picked by [EvalCases](https:/
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/voxel-paris-island"><img src="assets/thumbs/voxel-paris-island.jpg" width="200" alt="Voxel Paris Floating Island"></a><br><a href="cases/voxel-paris-island.md">Voxel Paris Floating Island</a> · 👍 134</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-reapers-ride"><img src="assets/thumbs/the-reapers-ride.jpg" width="200" alt="The Reaper's Ride — Grim Reaper Voxel Diorama"></a><br><a href="cases/the-reapers-ride.md">The Reaper's Ride — Grim Reaper Voxel Diorama</a> · 👍 103</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mechanical-watch-exploded"><img src="assets/thumbs/mechanical-watch-exploded.jpg" width="200" alt="Mechanical Watch Exploded View"></a><br><a href="cases/mechanical-watch-exploded.md">Mechanical Watch Exploded View</a> · 👍 79</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-coast-ascii"><img src="assets/thumbs/pelican-coast-ascii.jpg" width="200" alt="Pelican Coast: 3D ASCII Seaside Drive"></a><br><a href="cases/pelican-coast-ascii.md">Pelican Coast: 3D ASCII Seaside Drive</a> · 👍 34</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-svg-loop"><img src="assets/thumbs/pelican-bicycle-svg-loop.jpg" width="200" alt="Pelican Bicycle SVG Loop"></a><br><a href="cases/pelican-bicycle-svg-loop.md">Pelican Bicycle SVG Loop</a> · 👍 16</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/twenty-sites-showcase-reel"><img src="assets/thumbs/twenty-sites-showcase-reel.jpg" width="200" alt="~20 Websites Generated in One Session"></a><br><a href="cases/twenty-sites-showcase-reel.md">~20 Websites Generated in One Session</a> · 👍 12</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/floating-pagoda-island"><img src="assets/thumbs/floating-pagoda-island.jpg" width="200" alt="Floating Pagoda Island (One-Shot)"></a><br><a href="cases/floating-pagoda-island.md">Floating Pagoda Island (One-Shot)</a> · 👍 1</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/brickhaven-island-adventure"><img src="assets/thumbs/brickhaven-island-adventure.jpg" width="200" alt="Brickhaven — Toy-Brick Island Adventure"></a><br><a href="cases/brickhaven-island-adventure.md">Brickhaven — Toy-Brick Island Adventure</a> · 👍 0</td>
 </tr>
 </table>
 
-## Comparisons (6)
+## Comparisons (9)
 
 GLM-5.4 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -41,6 +47,11 @@ GLM-5.4 side by side with other models. Each comparison also appears in the othe
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/drifting-isle-comparison"><img src="assets/thumbs/drifting-isle-comparison.jpg" width="200" alt="Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/drifting-isle-comparison.md">Drifting Isle — GLM-5.4 vs DeepSeek V4.1 Flash</a> · 👍 102</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-peacock-bicycle-comparison"><img src="assets/thumbs/svg-peacock-bicycle-comparison.jpg" width="200" alt="SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5"></a><br><a href="comparisons/svg-peacock-bicycle-comparison.md">SVG Peacock on a Bicycle — GLM-5.4 vs Opus 5.5</a> · 👍 101</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 47</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/starry-night-mashup-drawing"><img src="assets/thumbs/starry-night-mashup-drawing.jpg" width="200" alt="Starry Night Mashup Drawing"></a><br><a href="comparisons/starry-night-mashup-drawing.md">Starry Night Mashup Drawing</a> · 👍 41</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
 </tr>
 </table>
 
