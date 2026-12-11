@@ -7,7 +7,7 @@
 The best real-world GLM-5.4 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Z.ai  
-**Released:** 2026-11-23  
+**Released:** 2026-11-22  
 **On EvalCases:** https://www.evalcases.com/models/glm-5-4
 
 ## Cases (12)
