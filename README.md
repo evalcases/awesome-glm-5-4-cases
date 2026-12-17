@@ -10,7 +10,7 @@ The best real-world GLM-5.4 outputs people posted, picked by [EvalCases](https:/
 **Released:** 2026-11-22  
 **On EvalCases:** https://www.evalcases.com/models/glm-5-4
 
-## Cases (12)
+## Cases (10)
 
 <table>
 <tr>
@@ -28,8 +28,6 @@ The best real-world GLM-5.4 outputs people posted, picked by [EvalCases](https:/
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-svg-loop"><img src="assets/thumbs/pelican-bicycle-svg-loop.jpg" width="200" alt="Pelican Bicycle SVG Loop"></a><br><a href="cases/pelican-bicycle-svg-loop.md">Pelican Bicycle SVG Loop</a> · 👍 16</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/twenty-sites-showcase-reel"><img src="assets/thumbs/twenty-sites-showcase-reel.jpg" width="200" alt="~20 Websites Generated in One Session"></a><br><a href="cases/twenty-sites-showcase-reel.md">~20 Websites Generated in One Session</a> · 👍 12</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/floating-pagoda-island"><img src="assets/thumbs/floating-pagoda-island.jpg" width="200" alt="Floating Pagoda Island (One-Shot)"></a><br><a href="cases/floating-pagoda-island.md">Floating Pagoda Island (One-Shot)</a> · 👍 1</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/brickhaven-island-adventure"><img src="assets/thumbs/brickhaven-island-adventure.jpg" width="200" alt="Brickhaven — Toy-Brick Island Adventure"></a><br><a href="cases/brickhaven-island-adventure.md">Brickhaven — Toy-Brick Island Adventure</a> · 👍 0</td>
 </tr>
 </table>
 
@@ -57,7 +55,7 @@ GLM-5.4 side by side with other models. Each comparison also appears in the othe
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
